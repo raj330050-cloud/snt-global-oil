@@ -1,0 +1,79 @@
+/* Dashboard Specific Styles */
+
+/* Stats Cards */
+.stats-card {
+    padding: 20px;
+    border-radius: 10px;
+    color: #fff;
+    transition: transform 0.3s;
+}
+.stats-card:hover {
+    transform: translateY(-5px);
+}
+.stats-card i {
+    font-size: 40px;
+    opacity: 0.5;
+}
+.stats-card h2 {
+    margin: 5px 0;
+    font-weight: 700;
+}
+.stats-card h6 {
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+/* Chart Container */
+.chart-container {
+    position: relative;
+    height: 300px;
+}
+
+/* Quick Actions */
+.quick-actions .btn {
+    margin: 5px 0;
+    text-align: left;
+}
+.quick-actions .btn i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+/* Recent Activity */
+.activity-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.activity-item:last-child {
+    border-bottom: none;
+}
+.activity-item .time {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Dashboard Widgets */
+.widget {
+    padding: 15px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+.widget-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Notification Badge */
+.notification-badge {
+    position: relative;
+}
+.notification-badge .badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    font-size: 10px;
+    padding: 2px 6px;
+}
